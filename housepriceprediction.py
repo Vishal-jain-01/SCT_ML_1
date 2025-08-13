@@ -17,14 +17,6 @@ print(data.isnull().sum())
 data = data.dropna()
 
 
-import seaborn as sns
-import matplotlib.pyplot as plt
-
-sns.pairplot(data)
-plt.show()
-
-print(data.corr())
-
 
 
 from sklearn.model_selection import train_test_split
